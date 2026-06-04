@@ -1,0 +1,30 @@
+# Dependencies (we have none, but in case someone adds them)
+node_modules/
+
+# Build artifacts (we have no build, but defensive)
+dist/
+build/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor noise
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Env
+.env
+.env.local
+
+# Coverage
+coverage/
+.nyc_output/

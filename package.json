@@ -1,0 +1,50 @@
+{
+  "name": "@predaxia/fingerprint-analyzer",
+  "version": "1.0.0",
+  "description": "Browser fingerprint analyzer with V4 reactive scoring. 22 vectors, no backend, no tracking, citation-grade methodology.",
+  "main": "fpa-core.js",
+  "files": [
+    "fpa-core.js",
+    "index.html",
+    "README.md",
+    "METHODOLOGY.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/scoring.test.js",
+    "start": "python3 -m http.server 8000 || python -m SimpleHTTPServer 8000",
+    "demo": "open index.html || xdg-open index.html || start index.html"
+  },
+  "keywords": [
+    "fingerprint",
+    "browser-fingerprint",
+    "privacy",
+    "opsec",
+    "anonymity",
+    "vpn",
+    "webrtc",
+    "canvas-fingerprint",
+    "webgl-fingerprint",
+    "audio-fingerprint",
+    "tracking",
+    "predaxia"
+  ],
+  "author": "Predaxia <hello@predaxia.com> (https://predaxia.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Predaxia/fingerprint-analyzer.git"
+  },
+  "homepage": "https://github.com/Predaxia/fingerprint-analyzer#readme",
+  "bugs": {
+    "url": "https://github.com/Predaxia/fingerprint-analyzer/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  }
+}
